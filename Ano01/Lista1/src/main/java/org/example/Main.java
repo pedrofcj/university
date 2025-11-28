@@ -2,14 +2,13 @@ package org.example;
 
 import java.util.*;
 
-//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
-// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 public class Main {
+
+    private static final Scanner _input = new Scanner(System.in);
+
     static void main() {
         execicio08();
     }
-
-    private static Scanner _input = new Scanner(System.in);
 
     /*
     A imobiliária Imóbilis vende apenas terrenos retangulares. Faça um algoritmo leia as dimensões
