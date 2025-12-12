@@ -1,25 +1,19 @@
 package org.example;
 
-import java.util.*;
+import java.util.Scanner;
 
-public class Main {
-
-    private static final Scanner _input = new Scanner(System.in);
-
-    static void main() {
-        execicio08();
-    }
-
+public final class Lista01 {
     /*
     A imobiliária Imóbilis vende apenas terrenos retangulares. Faça um algoritmo leia as dimensões
     necessárias de um terreno com esse formato em metros, calcule e exiba a área desse terreno em
     metros quadrados.
      */
     public static void execicio01() {
+        Scanner input = new Scanner(System.in);
         System.out.print("Informe o comprimento: ");
-        float comprimento = _input.nextFloat();
+        float comprimento = input.nextFloat();
         System.out.print("Informe a largura: ");
-        float largura = _input.nextFloat();
+        float largura = input.nextFloat();
         float area = comprimento * largura;
         System.out.println("A área do terreno é " + area + "m²");
     }
@@ -29,8 +23,9 @@ public class Main {
     comprados para um haras.
      */
     public static void execicio02() {
+        Scanner input = new Scanner(System.in);
         System.out.print("Informe o número de cavalos: ");
-        int numCavalos = _input.nextInt();
+        int numCavalos = input.nextInt();
         int numFerraduras = numCavalos * 4;
         System.out.println("Serão necessárias " + numFerraduras + " ferraduras.");
     }
@@ -42,10 +37,11 @@ public class Main {
     de pães e broas vendidos em um dia e calcule o total arrecadado em euros
      */
     public static void execicio03() {
+        Scanner input = new Scanner(System.in);
         System.out.print("Informe o número de pães vendidos: ");
-        int numPaes = _input.nextInt();
+        int numPaes = input.nextInt();
         System.out.print("Informe o número de broas vendidas: ");
-        int numBroas = _input.nextInt();
+        int numBroas = input.nextInt();
 
         float valorPao = 0.14f;
         float valorBroa = 1.20f;
@@ -60,10 +56,11 @@ public class Main {
     quantidade de litros que foram abastecidos com o valor disponível e exiba na tela.
      */
     public static void execicio04() {
+        Scanner input = new Scanner(System.in);
         System.out.print("Informe o preço do litro do combustível: ");
-        float precoLitro = _input.nextFloat();
+        float precoLitro = input.nextFloat();
         System.out.print("Informe o valor disponível para abastecer: ");
-        float valorDisponivel = _input.nextFloat();
+        float valorDisponivel = input.nextFloat();
 
         float litrosAbastecidos = valorDisponivel / precoLitro;
         System.out.println("Foram abastecidos " + litrosAbastecidos + " litros de combustível.");
@@ -74,8 +71,9 @@ public class Main {
     metros.
      */
     public static void execicio05() {
+        Scanner input = new Scanner(System.in);
         System.out.print("Informe a altura em centímetros: ");
-        float alturaCm = _input.nextFloat();
+        float alturaCm = input.nextFloat();
         float alturaM = alturaCm / 100;
         System.out.println("A altura em metros é: " + alturaM + "m");
     }
@@ -85,8 +83,9 @@ public class Main {
     tela.
      */
     public static void execicio06() {
+        Scanner input = new Scanner(System.in);
         System.out.print("Informe o tempo em minutos: ");
-        int tempoMin = _input.nextInt();
+        int tempoMin = input.nextInt();
         float tempoSegundos = tempoMin * 60;
 
         System.out.println("O tempo em segundos é " +  tempoSegundos);
@@ -98,8 +97,9 @@ public class Main {
     o desconto.
      */
     public static void execicio07() {
+        Scanner input = new Scanner(System.in);
         System.out.print("Informe o valor total da compra: ");
-        float valorTotal = _input.nextFloat();
+        float valorTotal = input.nextFloat();
 
         float valorComDesconto = valorTotal * 0.85f;
 
@@ -114,16 +114,17 @@ public class Main {
     sem desconto, o valor do desconto e o valor final da compra com o desconto aplicado
      */
     public static void execicio08() {
+        Scanner input = new Scanner(System.in);
         short valorCamiseta = 10;
         short valorCalca = 35;
         short valorCinto = 15;
 
         System.out.print("Informe a quantidade de camisetas: ");
-        int quantidadeCamiseta = _input.nextInt();
+        int quantidadeCamiseta = input.nextInt();
         System.out.print("Informe a quantidade de calca: ");
-        int quantidadeCalcas = _input.nextInt();
+        int quantidadeCalcas = input.nextInt();
         System.out.print("Informe a quantidade de cintos ");
-        int quantidadeCintos = _input.nextInt();
+        int quantidadeCintos = input.nextInt();
 
         int valorTotalCamisetas = quantidadeCamiseta * valorCamiseta;
         int valorTotalCalca = quantidadeCalcas * valorCalca;
