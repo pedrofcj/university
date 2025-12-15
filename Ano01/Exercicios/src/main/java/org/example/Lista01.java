@@ -16,6 +16,7 @@ public final class Lista01 {
         float largura = input.nextFloat();
         float area = comprimento * largura;
         System.out.println("A área do terreno é " + area + "m²");
+        input.close();
     }
 
     /*
@@ -28,6 +29,7 @@ public final class Lista01 {
         int numCavalos = input.nextInt();
         int numFerraduras = numCavalos * 4;
         System.out.println("Serão necessárias " + numFerraduras + " ferraduras.");
+        input.close();
     }
 
     /*
@@ -48,6 +50,7 @@ public final class Lista01 {
 
         float totalArrecadado = (numPaes * valorPao) + (numBroas * valorBroa);
         System.out.println("O total arrecadado foi de €" + totalArrecadado);
+        input.close();
     }
 
     /*
@@ -64,6 +67,7 @@ public final class Lista01 {
 
         float litrosAbastecidos = valorDisponivel / precoLitro;
         System.out.println("Foram abastecidos " + litrosAbastecidos + " litros de combustível.");
+        input.close();
     }
 
     /*
@@ -76,6 +80,7 @@ public final class Lista01 {
         float alturaCm = input.nextFloat();
         float alturaM = alturaCm / 100;
         System.out.println("A altura em metros é: " + alturaM + "m");
+        input.close();
     }
 
     /*
@@ -89,6 +94,7 @@ public final class Lista01 {
         float tempoSegundos = tempoMin * 60;
 
         System.out.println("O tempo em segundos é " +  tempoSegundos);
+        input.close();
     }
 
     /*
@@ -104,6 +110,7 @@ public final class Lista01 {
         float valorComDesconto = valorTotal * 0.85f;
 
         System.out.println("O valor com desconto é de €" + valorComDesconto);
+        input.close();
     }
 
     /*
@@ -137,5 +144,6 @@ public final class Lista01 {
         System.out.println("O valor total da compra é de €" + valorTotalCompra);
         System.out.println("O valor do desconto é de €" + valorDesconto);
         System.out.println("O valor final com desconto aplicado é de €" + valorFinal);
+        input.close();
     }
 }

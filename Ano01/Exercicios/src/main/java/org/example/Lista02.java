@@ -19,6 +19,7 @@ public class Lista02 {
         float valorPagar = pesoKg * precoKg;
 
         System.out.println("O valor a pagar é €" + valorPagar);
+        input.close();
     }
 
     /*
@@ -37,6 +38,7 @@ public class Lista02 {
         System.out.println("Salário inicial: €" + salarioInicial);
         System.out.println("Salário com aumento de 15%: €" + salarioComAumento);
         System.out.println("Salário final (após 8% de impostos): €" + salarioFinal);
+        input.close();
     }
 
     /*
@@ -61,6 +63,7 @@ public class Lista02 {
         float totalLitros = total33cl + total750ml + total1_3L;
 
         System.out.println("Total de litros comprados: " + totalLitros + "L");
+        input.close();
     }
 
     /*
@@ -95,6 +98,7 @@ public class Lista02 {
         float total = totalCentimos + totalEuros;
 
         System.out.println("Total economizado: €" + total);
+        input.close();
     }
 
     /*
@@ -112,6 +116,7 @@ public class Lista02 {
         float quantidadeSalariosMinimos = salarioFuncionario / salarioMinimo;
 
         System.out.println("O funcionário ganha " + quantidadeSalariosMinimos + " salários mínimos.");
+        input.close();
     }
 
     /*
@@ -139,5 +144,6 @@ public class Lista02 {
 
         System.out.println("Pessoa 1 deve pagar " + percentual1 + "% (€" + valor1 + ")");
         System.out.println("Pessoa 2 deve pagar " + percentual2 + "% (€" + valor2 + ")");
+        input.close();
     }
 }

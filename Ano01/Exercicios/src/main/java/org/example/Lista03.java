@@ -23,6 +23,7 @@ public final class Lista03 {
         }
 
         System.out.println("O valor do desconto previdenciário é €" + desconto);
+        input.close();
     }
 
     /*
@@ -48,6 +49,7 @@ public final class Lista03 {
         }
 
         System.out.println("O valor de venda é €" + valorVenda);
+        input.close();
     }
 
     /*
@@ -73,6 +75,7 @@ public final class Lista03 {
         }
 
         System.out.println("O peso ideal é " + pesoIdeal + " kg");
+        input.close();
     }
 
     /*
@@ -120,6 +123,7 @@ public final class Lista03 {
         if (notas5 > 0) {
             System.out.println(notas5 + " nota(s) de 5 euros.");
         }
+        input.close();
     }
 
     /*
@@ -156,6 +160,7 @@ public final class Lista03 {
         }
 
         System.out.println("Categoria: " + categoria);
+        input.close();
     }
 
     /*
@@ -207,5 +212,6 @@ public final class Lista03 {
                 System.out.println("Condição de pagamento inválida.");
                 break;
         }
+        input.close();
     }
 }
